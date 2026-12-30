@@ -16,7 +16,7 @@ Built to mirror production e-commerce workflows, channel isolation, 3PL/API reco
 
 | Day | Artifact | Problem Mirrored | Key Techniques |
 | :--- | :--- | :--- | :--- |
-| 1 | `sql/01_channel_cohort_analysis.sql` | Isolating noisy acquisition channels (e.g., marketplace/social) & evaluating promo/supplier cohorts | `QUALIFY`, `ROW_NUMBER()`, net margin vs. gross revenue, return-rate hygiene |
+| 1 | `sql/01_channel_cohort_analysis.sql` | Isolating noisy acquisition channels (e.g., marketplace/social) & evaluating promo/supplier cohorts | `QUALIFY`, `ROW_NUMBER()`, net margin vs. gross revenue, return-rate  |
 | 2 | `sql/02_3pl_reconciliation_asserts.sql` | Preventing silent drift during 3PL/warehouse migrations & API syncs | Header/line reconciliation, `ST_DISTANCE` fulfillment checks, `ASSERT` gates |
 | 3 | `sql/03_partner_authorized_views.sql` | Sharing investor/agency/partner reporting without exposing PII or unit costs | Authorized Views, cross-dataset permissions, `EXCEPT` / policy tags |
 | 4 | `functions/api_ingestor/` + `cloudbuild.yaml` | Replacing manual console edits with versioned CI/CD | Branch/PR workflow, Cloud Build triggers, idempotent BigQuery loads |
