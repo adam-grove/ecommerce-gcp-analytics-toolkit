@@ -1,0 +1,17 @@
+# Local secrets & GCP credentials
+*.json
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS & editor artifacts
+.DS_Store
+.vscode/
+.idea/
