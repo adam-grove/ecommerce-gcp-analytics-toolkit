@@ -22,10 +22,3 @@ Built to mirror production e-commerce workflows—channel isolation, 3PL/API rec
 | 4 | `functions/api_ingestor/` + `cloudbuild.yaml` | Replacing manual console edits with versioned CI/CD | Branch/PR workflow, Cloud Build triggers, idempotent BigQuery loads |
 | 5 | `functions/error_triage_bot/` | Cutting crash-triage time with actionable alerts | Log/job error routing, LLM root-cause hints, Slack webhook formatting |
 
-## Quick Start
-
-1. **Set variables** (never commit real project IDs or secrets):
-   ```bash
-   export PROJECT_ID="your-gcp-project-id"
-   export REGION="us-central1"
-   export DATASET="thelook_practice"
